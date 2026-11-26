@@ -99,3 +99,8 @@ nautilus -q
   `blip --file=/path/to/file` (or the Flatpak equivalent) works in a terminal.
 - **Network locations and Trash:** The menu item only appears when every
   selected item is a local file or folder, because Blip needs local paths.
+
+## License
+
+This project is licensed under the GNU General Public License, version 3 or
+later. See [LICENSE](LICENSE) for the full text.

@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 #
+# Copyright (C) 2026 cadmium
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
 # Per-user installer for the "Send with Blip" Nautilus extension.
 
 set -euo pipefail

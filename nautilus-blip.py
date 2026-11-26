@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 cadmium
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Nautilus extension that opens the selected files or folders in Blip."""
 
 import shlex
